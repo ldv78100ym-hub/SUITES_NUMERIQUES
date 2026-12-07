@@ -1,0 +1,23 @@
+RAPPORT DROITS D'AUTEUR v1
+Derniere execution : 2026-12-07 02:05 UTC
+Bandeau (c) 2026 Yann Merdy : usage educatif libre, commercialisation du code
+et du contenu interdite, textes de loi (CPI). Insertion automatique idempotente.
+
+Fichiers modifies cette execution : 11
+  + DEFINITIONS_SUITES_NUMERIQUES.html
+  + SOMMAIRE_SUITES_NUMERIQUES_2025-2026.html
+  + SUITES_ARITHMETIQUES_EXERCICES.html
+  + SUITES_ARITHMETIQUES_EXERCICES_CONCEPTUALISES_VALEURS_DYNAMIQUE.html
+  + SUITES_ARITHM_GEOM_COURS.html
+  + SUITES_ARITHM_GEOM_METHODES.html
+  + SUITES_GEOMETRIQUES_EXERCICES_CONCEPTUALISES_VALEURS_DYNAMIQUE.html
+  + SUITES_NUMERIQUES_LECONS.html
+  + SUITE_ARITHMETIQUE_V2.html
+  + SUITE_GEOMETRIQUE_V2.html
+  + VARIATION_SUITES_NUMERIQUES.html
+
+Fichiers deja traites (marqueur present, rien a faire) : 0
+
+Fichiers deja equipes d'un element droits d'auteur (a completer manuellement) : 0
+
+Erreurs : 0
